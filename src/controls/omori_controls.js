@@ -1,11 +1,11 @@
 
 export const omori_controls=(k)=>{
 
-    const omori = k.get("player")[0];
+    const omori = k.get("omori")[0];
     omori.play("idle_down");
     let isMoving = false;
 
-    const aubrey = k.get("player")[1];
+    const aubrey = k.get("aubrey")[0];
     aubrey.play("idle_down");
 
 
@@ -58,10 +58,9 @@ k.onKeyDown(["down", "s"], ()=>{
 
 k.onKeyRelease(["down", "s"], ()=>{
     omori.play('idle_down');
+     k.debug.log("Is moved")
     isMoving = false;
 })
-
-
 
 const isShape = omori.is("shape");
 }

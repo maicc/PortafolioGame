@@ -5,7 +5,7 @@ import { textComponents } from "./components/textComponents";
 import { character_sprites } from "./sprites/character_sprites";
 import { land_sprites } from "./sprites/land_sprites";
 import { load_sprites } from "./sprites/load_sprites";
-
+import { events } from "./events/events";
 
 const k = kaplay({
     height: 1000,
@@ -19,4 +19,4 @@ character_sprites(k);
 land_sprites(k);
 omori_controls(k);
 textComponents(k);
-
+events(k);

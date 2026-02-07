@@ -35,5 +35,5 @@ k.loadSprite("omori_sheet", "sprites/DW_OMORI.png", {
     }
 });
 
-k.loadFont("pixelFonts", "fonts/at01.ttf")
+k.loadFont("pixelFonts", "fonts/04B_03__.TTF")
 }
